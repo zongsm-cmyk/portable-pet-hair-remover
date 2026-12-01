@@ -51,6 +51,10 @@ ar:{
 }
 };
 
+
+Object.assign(names.fr,{verifiedOffersTitle:'Kits numériques et services disponibles',verifiedOffersDescription:'Comparez cinq kits originaux à partir de $9 et découvrez notre audit PostgreSQL à $300. Les abonnements tiers non disponibles restent accessibles via le filtre.',verifiedOffersLink:'Voir les offres et les services →'});
+Object.assign(names.en,{verifiedOffersTitle:'Available digital kits and services',verifiedOffersDescription:'Compare five original kits from $9 and explore our $300 PostgreSQL audit. Unavailable third-party subscriptions remain accessible through the filter.',verifiedOffersLink:'View offers and services →'});
+Object.assign(names.ar,{verifiedOffersTitle:'الحزم الرقمية والخدمات المتاحة',verifiedOffersDescription:'قارن خمس حزم أصلية تبدأ من 9 دولارات، وتعرّف على خدمة تدقيق PostgreSQL بسعر 300 دولار. يمكن عرض الاشتراكات الخارجية غير المتاحة عبر المرشح.',verifiedOffersLink:'عرض الحزم والخدمات ←'});
 function localizeOriginals(){
  for(const card of original){
   const copy=lang==='fr'?originalFrench.get(card.dataset.owned):originalDescriptions[card.dataset.owned]?.[lang];
@@ -72,7 +76,7 @@ const originalFrench=new Map(original.map(card=>[card.dataset.owned,{
 }]));
 const selected=new Set();
 const grid=$('#cards');
-let category='all',term='',sort='featured',availableOnly=false,lang='fr';
+let category='all',term='',sort='featured',availableOnly=true,lang='fr';
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function thirdPartyCard(p){
   const c=document.createElement('article');c.className='card';c.dataset.group=p.group;c.dataset.title=p.name;c.dataset.price='';c.dataset.available='false';
