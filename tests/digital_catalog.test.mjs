@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const js=readFileSync(new URL('../assets/ascorshop.js',import.meta.url),'utf8');
 const css=readFileSync(new URL('../assets/ascorshop.css',import.meta.url),'utf8');
@@ -18,7 +19,9 @@ test('AscorShop has working search, categories, sorting and selection controls',
   assert.match(css,/@media\(max-width:650px\)/);
   assert.match(html,/assets\/ascorshop.css/);
   assert.match(html,/assets\/ascorshop.js/);
-  assert.match(html,/ascorshop\.js\?v=20261114-polish3/);
+  const version=createHash('sha256').update(js,'utf8').digest('hex').slice(0,12);
+  assert.ok(html.includes('/assets/ascorshop.js?v='+version),'script URL must match actual deployed content hash');
+  assert.match(js,/availableOnly=true/);
   assert.match(html,/ascorshop\.css\?v=20261114-polish3/);
 });
 test('No payment or physical affiliate offer is active on the homepage',()=>{
