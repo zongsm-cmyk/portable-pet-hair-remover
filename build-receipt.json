@@ -7,7 +7,7 @@
   "payment_executed": false,
   "files": {
     "assets/ascorshop.css": "7c1662526a12935b256a539045add2531ca07b58292c91e4653a9af827a46df9",
-    "assets/ascorshop.js": "e95fa177b332337222d76a106f6bebb07a0c5b7eb7c46934a9d77744630175b5",
+    "assets/ascorshop.js": "c7c070f29e8b4f35c54dee4f475fbfda126f508086ff705d54b7968d13be8e3a",
     "assets/store.css": "c5c1af849cf7f143d55d68d36fff8da947f461c941c887272560b74ea3efbe50",
     "assets/store.js": "c80aa26929504a162dd90c49ae4e531421b529dcb40b97291b2d2876cf7d8f59",
     "assets/vivid.css": "e632ee59eb561dd1dd3c423530e982516b3a5bac8808c14c5506a7c3752c513b",
@@ -24,7 +24,7 @@
     "guides/protect-car-doors-from-dog-scratches/index.html": "e64b89b9d27dc61cbb51bee69d90fcbae2f1ceb9cd2dd9ec0263313573b667e1",
     "guides/remove-pet-hair-from-car-seats/index.html": "e64b89b9d27dc61cbb51bee69d90fcbae2f1ceb9cd2dd9ec0263313573b667e1",
     "guides/remove-pet-hair-from-sofa/index.html": "e64b89b9d27dc61cbb51bee69d90fcbae2f1ceb9cd2dd9ec0263313573b667e1",
-    "index.html": "697c0f6abdaa3dca4ae339539e4f93c232fb301c4ec9c102b4c87fa67a00808d",
+    "index.html": "6f57b71c03431d58e70dbe210607d03fc2c664b14e9dc08f4cac832306b794ad",
     "policies/contact/index.html": "80af3c3d74a22281c5d2102e6b50fbff4ea38dc935cb5ff9250b44116dac3036",
     "policies/privacy/index.html": "e64b89b9d27dc61cbb51bee69d90fcbae2f1ceb9cd2dd9ec0263313573b667e1",
     "policies/refunds/index.html": "e64b89b9d27dc61cbb51bee69d90fcbae2f1ceb9cd2dd9ec0263313573b667e1",
