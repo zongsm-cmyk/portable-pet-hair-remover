@@ -52,9 +52,9 @@ ar:{
 };
 
 
-Object.assign(names.fr,{verifiedOffersTitle:'Kits numériques et services disponibles',verifiedOffersDescription:'Comparez cinq kits originaux à partir de $9 et découvrez notre audit PostgreSQL à $300. Les abonnements tiers non disponibles restent accessibles via le filtre.',verifiedOffersLink:'Voir les offres et les services →'});
-Object.assign(names.en,{verifiedOffersTitle:'Available digital kits and services',verifiedOffersDescription:'Compare five original kits from $9 and explore our $300 PostgreSQL audit. Unavailable third-party subscriptions remain accessible through the filter.',verifiedOffersLink:'View offers and services →'});
-Object.assign(names.ar,{verifiedOffersTitle:'الحزم الرقمية والخدمات المتاحة',verifiedOffersDescription:'قارن خمس حزم أصلية تبدأ من 9 دولارات، وتعرّف على خدمة تدقيق PostgreSQL بسعر 300 دولار. يمكن عرض الاشتراكات الخارجية غير المتاحة عبر المرشح.',verifiedOffersLink:'عرض الحزم والخدمات ←'});
+Object.assign(names.fr,{verifiedOffersTitle:'Kits numériques et services disponibles',verifiedOffersDescription:'Comparez quatre kits originaux à partir de $9 et découvrez notre audit PostgreSQL à $300. Les abonnements tiers non disponibles restent accessibles via le filtre.',verifiedOffersLink:'Voir les offres et les services →'});
+Object.assign(names.en,{verifiedOffersTitle:'Available digital kits and services',verifiedOffersDescription:'Compare four original kits from $9 and explore our $300 PostgreSQL audit. Unavailable third-party subscriptions remain accessible through the filter.',verifiedOffersLink:'View offers and services →'});
+Object.assign(names.ar,{verifiedOffersTitle:'الحزم الرقمية والخدمات المتاحة',verifiedOffersDescription:'قارن أربع حزم أصلية تبدأ من 9 دولارات، وتعرّف على خدمة تدقيق PostgreSQL بسعر 300 دولار. يمكن عرض الاشتراكات الخارجية غير المتاحة عبر المرشح.',verifiedOffersLink:'عرض الحزم والخدمات ←'});
 function localizeOriginals(){
  for(const card of original){
   const copy=lang==='fr'?originalFrench.get(card.dataset.owned):originalDescriptions[card.dataset.owned]?.[lang];
