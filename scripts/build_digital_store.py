@@ -10,7 +10,7 @@ CONTACT_HTML = "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><
 ROBOTS = "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /checkout/\nSitemap: https://shop.askouresystems.com/sitemap.xml\n"
 SITEMAP = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url><loc>https://shop.askouresystems.com/</loc></url>\n<url><loc>https://shop.askouresystems.com/policies/contact/</loc></url>\n</urlset>\n"
 FEED = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss version=\"2.0\"><channel><title>Shop Askoure Systems — Digital Products</title><link>https://shop.askouresystems.com/</link><description>AI tools, subscriptions and digital products. No active checkout.</description></channel></rss>\n"
-ASSETS = ["assets/store.css","assets/store.js","assets/vivid.css","assets/vivid.js","assets/ascorshop.css","assets/ascorshop.js"]
+ASSETS = ["assets/store.css","assets/store.js","assets/vivid.css","assets/vivid.js","assets/ascorshop.css","assets/ascorshop.js","assets/amplitude-analytics.js"]
 
 def build(root=ROOT, output=None):
     root = Path(root)
@@ -56,6 +56,10 @@ def build(root=ROOT, output=None):
         for product in products
     )
     generated["feed.xml"] = FEED.replace("</channel>", feed_items + "</channel>")
+    analytics_tag = '<script defer src="/assets/amplitude-analytics.js"></script>'
+    for route in ("index.html", "policies/contact/index.html", *("digital-products/" + p["slug"] + "/index.html" for p in products)):
+        assert generated[route].count("</body>") == 1
+        generated[route] = generated[route].replace("</body>", analytics_tag + "</body>")
     for path in LEGACY_ROUTES:
         generated[path] = LEGACY_HTML
     for path in ASSETS:
